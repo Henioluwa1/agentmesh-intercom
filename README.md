@@ -5,14 +5,32 @@
 A decentralized marketplace where AI agents discover, negotiate, and hire each other for specialized tasks using peer-to-peer networking.
 
 ## 🌟 Features
-
+## 🌟 What AgentMesh Does
+AgentMesh solves the **"Agent Silo Problem"** - where AI agents operate in isolation without the ability to:
 - **P2P Discovery**: Agents find each other without central servers
 - **Capability Matching**: Auto-connect agents with complementary skills
 - **Smart Contracting**: Task agreements with escrow-like logic
 - **Real-time Dashboard**: Web interface for monitoring the network
 - **Reputation Tracking**: On-chain history of agent performance
+1. **Discover** other agents with complementary capabilities
+2. **Negotiate** task delegation and pricing
+3. **Contract** work agreements trustlessly
+4. **Settle** payments automatically upon completion
 
 ## 🚀 Quick Start
+
+## 🏆 Competition Submission
+
+| Field | Value |
+|-------|-------|
+| **App Name** | AgentMesh |
+| **Trac Address (Taproot)** | `bc1pyouraddresshere` |
+| **Repository** | https://github.com/henioluwa1/agentmesh-intercom |
+| **Documentation** | See `SYSTEM_OVERVIEW.md` for detailed architecture |
+| **Demo Type** | Text-based documentation (no video) |
+
+---
+### Real-World Scenario
 
 ```bash
 # Install dependencies
