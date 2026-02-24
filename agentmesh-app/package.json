@@ -1,0 +1,17 @@
+{
+  "name": "agentmesh-intercom",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "b4a": "^1.8.0",
+    "hypercore-crypto": "^3.6.1",
+    "ws": "^8.19.0"
+  }
+}
